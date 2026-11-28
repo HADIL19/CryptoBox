@@ -1,7 +1,7 @@
 # CryptoBox
 
 Outil de chiffrement classique codé à la main, sans bibliothèque de cryptographie.
-Projet BSD, en binôme (groupe 18). Python 3, aucune dépendance externe
+Projet BSD. Python 3, aucune dépendance externe
 (uniquement `string`, `unicodedata` et `collections` de la bibliothèque standard).
 
 ## Contenu du dépôt
